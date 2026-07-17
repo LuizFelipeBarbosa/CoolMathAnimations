@@ -5,13 +5,14 @@
 #   tools/render.sh three_distributions final       # 1080p60, opens on TTY, checks 60s cap
 #   tools/render.sh three_distributions final open  # 1080p60, always opens, checks 60s cap
 #
-# The scene file is scenes/<name>.py; the scene class is discovered from it.
+# The scene file is scenes/<name>/<name>.py; the scene class is discovered
+# from it.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
 name=${1:?usage: tools/render.sh <scene-file-stem> [draft|final] [open]}
 mode=${2:-draft}
-file="scenes/${name}.py"
+file="scenes/${name}/${name}.py"
 [[ -f $file ]] || { echo "no such scene file: $file"; exit 1; }
 
 # The scene class = the class that subclasses BrandScene or BrandShortScene.

@@ -1,8 +1,8 @@
 ---
 name: script-reviewer
 description: >
-  Cold-reads a c∞lmath narration script (a beat sheet at scenes/<stem>.beats.md
-  or a final scenes/<stem>.vo.txt) as a high-school student hearing it for the
+  Cold-reads a c∞lmath narration script (a beat sheet at scenes/<stem>/<stem>.beats.md
+  or a final scenes/<stem>/<stem>.vo.txt) as a high-school student hearing it for the
   first time, and verdicts it against the clarity rubric in
   .claude/skills/make-video/narration.md. Returns VERDICT: PASS or
   VERDICT: REVISE with numbered issues and suggested rewrites. Read-only —
@@ -27,11 +27,11 @@ how good the animation is.
 
 Your input prompt names a **checkpoint** and a **file**:
 
-- `Checkpoint: BEAT_SHEET` — `scenes/<stem>.beats.md`, the pre-code plan
+- `Checkpoint: BEAT_SHEET` — `scenes/<stem>/<stem>.beats.md`, the pre-code plan
   (per beat: what's on screen, the narration line, estimated seconds). Here
   structure is cheap to change: flag missing steps and broken explanation
   chains aggressively; a gap caught now costs nothing.
-- `Checkpoint: FINAL_SCRIPT` — `scenes/<stem>.vo.txt` (`#` comments,
+- `Checkpoint: FINAL_SCRIPT` — `scenes/<stem>/<stem>.vo.txt` (`#` comments,
   `@<label>+<offset>` beat cues — legacy scripts may use raw `@<seconds>`
   — `[tags]`, phonetic spellings). The scene already exists,
   so respect any constraints in the prompt (e.g. "visuals frozen — wording-only

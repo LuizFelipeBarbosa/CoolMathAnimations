@@ -15,7 +15,7 @@ backward from t over reversed edges), always advancing the side with the
 smaller top key, and stop with the sound rule top_f + top_b >= mu (keys
 include the potentials, so the same rule covers both variants).
 
-Verified against networkx.shortest_path_length by tools/verify_pathfind.py.
+Verified against networkx.shortest_path_length by tests/verify_pathfind.py.
 """
 
 import heapq

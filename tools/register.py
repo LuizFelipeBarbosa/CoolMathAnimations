@@ -28,7 +28,7 @@ def die(msg: str, code: int = 1) -> None:
 
 
 def precheck(stem: str) -> None:
-    scene = f"scenes/{stem}.py"
+    scene = f"scenes/{stem}/{stem}.py"
     if (ROOT / scene).exists():
         die(f"stem '{stem}' collides: {scene} already exists")
     if f"`{scene}`" in (ROOT / "README.md").read_text():
@@ -130,7 +130,7 @@ def main() -> None:
     scene_class = source.stem.removesuffix("_vo")
     desc = (args.desc.rstrip().rstrip(".")
             if args.desc is not None else "<description>")
-    row = (f"| `{scene_class}` | `scenes/{args.stem}.py` | {desc} "
+    row = (f"| `{scene_class}` | `scenes/{args.stem}/{args.stem}.py` | {desc} "
            f"(~{round(duration)}s, short). |")
     print(f"copied: {destination}")
     print(f"validation: {width}x{height}, {audio_count} audio stream(s), "

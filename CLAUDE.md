@@ -20,9 +20,12 @@ lib/base.py          BrandScene (legacy 16:9) + BrandShortScene (9:16 shorts),
 lib/charts.py        PMFChart: bar charts with a convergence outline
 lib/pmf.py           hypergeometric / binomial / poisson / normal
 lib/fibonacci.py     Fibonacci square tiling + its continuous quarter-arc spiral
-scenes/_template.py  copy this to start a new animation
-scenes/*.py          one file per animation (+ <stem>.beats.md beat sheet
-                     and <stem>.vo.txt narration alongside)
+lib/osm.py           lower-NYC street network (cached in cache/osm/)
+lib/pathfind.py      the four search algorithms of the pathfinding series
+scenes/<topic>/      ONE FOLDER PER ANIMATION, filenames keep the stem:
+                     <topic>.py scene + <topic>.beats.md beat sheet +
+                     <topic>.vo.txt narration
+scenes/_template/    _template.py — copy this to start a new animation
 tools/render.sh      tools/render.sh <scene> [draft|final]
 tools/frames.py      pull stills out of a render to check layout
 tools/voiceover.py   synthesize narration (Luiz's cloned voice) + mux onto
@@ -30,8 +33,11 @@ tools/voiceover.py   synthesize narration (Luiz's cloned voice) + mux onto
 tools/music.py       generate this video's music bed with Google Lyria 3
                      (fixed chip-funk base prompt + per-video --flavor;
                      needs GEMINI_API_KEY)
-voice/               F5-TTS reference: ref.wav + its exact transcript ref.txt
-fonts/               Archivo Black + Space Mono (registered by lib.brand)
+tools/register.py    validate + copy a finished video into media/final/
+tests/               numeric verification gates (verify_lib, verify_pathfind)
+assets/voice/        F5-TTS reference: ref.wav + its exact transcript ref.txt
+assets/fonts/        Archivo Black + Space Mono (registered by lib.brand)
+cache/               regenerable data caches (OSM graphml; gitignored)
 media/               renders (gitignored-scale output; don't hand-edit)
 ```
 
@@ -40,7 +46,10 @@ media/               renders (gitignored-scale output; don't hand-edit)
 Follow this every time. Do not improvise a new structure.
 
 ### 1. Scaffold
-Copy `scenes/_template.py` to `scenes/<topic>.py`. The scene class MUST
+Make `scenes/<topic>/` and copy `scenes/_template/_template.py` to
+`scenes/<topic>/<topic>.py` (the folder holds the scene plus its
+`.beats.md` / `.vo.txt` sidecars; filenames keep the stem so manim's
+output dirs stay unique). The scene class MUST
 subclass `BrandShortScene` (`tools/render.sh` discovers the class by looking
 for that base, or legacy `BrandScene`). Scene files start with the two-line
 `sys.path` bootstrap so `from lib... import` works — keep it — and MUST call
@@ -105,13 +114,13 @@ tools/render.sh <topic> final    # 1080p60; prints duration, exits 3 if >60s
 ```
 
 ### 6. Voiceover (optional but standard for uploads)
-Write `scenes/<topic>.vo.txt` — one narration line per row, plain words,
+Write `scenes/<topic>/<topic>.vo.txt` — one narration line per row, plain words,
 matching the captions beat for beat. Before synthesizing, the script must
 pass the `script-reviewer` agent (cold-read clarity gate — a high-schooler
 must be able to follow the words alone; rubric in
 `.claude/skills/make-video/narration.md`):
 `claude --agent script-reviewer --allowedTools "Read Glob Grep" -p
-"Checkpoint: FINAL_SCRIPT. Topic: <topic>. Review scenes/<stem>.vo.txt."` Prefix a line with `@<label>+<offset>`
+"Checkpoint: FINAL_SCRIPT. Topic: <topic>. Review scenes/<stem>/<stem>.vo.txt."` Prefix a line with `@<label>+<offset>`
 (e.g. `@payoff+0.4` — a beat label from the scene's `self.beat()` calls,
 resolved against the render's `beats.json` at mux time; raw `@<seconds>`
 still works for legacy scripts) to cue it to a moment in the video;
@@ -124,10 +133,10 @@ It speaks in Luiz's cloned voice — default engine is the ElevenLabs API on
 the expressive `eleven_v3` model (performs punctuation and inline `[tags]`;
 write narration conversationally — contractions, questions, connective
 tissue — per `.claude/skills/make-video/narration.md`; credentials in
-`.env`/`voice/elevenlabs.json`; costs credits per character, so don't
+`.env`/`assets/voice/elevenlabs.json`; costs credits per character, so don't
 `--force` casually); `--model eleven_multilingual_v2` is the stable
 ElevenLabs fallback and `--engine f5` is the free offline fallback
-(local F5-TTS, reference in `voice/ref.wav` + `ref.txt`). Segments cache in
+(local F5-TTS, reference in `assets/voice/ref.wav` + `ref.txt`). Segments cache in
 `media/vo/<topic>/` (only edited lines re-synthesize; cache keys include the
 engine, so the two never collide), prints a timing table, and muxes onto the
 newest render without re-encoding video. LISTEN to the result — check the
@@ -162,7 +171,7 @@ phases 1, 3, 6).
 Orchestrator procedure:
 1. Parse the request into a topic list; derive a snake_case stem for each
    up front and collision-check the whole set (`tools/register.py <stem>
-   --precheck` covers `scenes/*.py` + the README table) AND against each
+   --precheck` covers `scenes/<stem>/` + the README table) AND against each
    other. Agents never rename stems.
 2. Launch one `video-producer` agent per topic with: the topic, the
    assigned stem, and any per-topic constraints. **≤4 concurrent** —
@@ -214,7 +223,8 @@ All visual output MUST follow `design.md`. Non-negotiable:
 - **Ink** = axes, ticks, neutral labels. **Line** = ghosts, traces, hairlines.
 - Convergence idiom: draw the limit as a stroke-only red outline, the moving
   distribution as narrower solid blue bars, and `self.bring_to_front(outline)`
-  so the bars visibly fill INTO it. See `scenes/three_distributions.py`.
+  so the bars visibly fill INTO it. See
+  `scenes/three_distributions/three_distributions.py`.
 
 ## Gotchas that have already bitten us
 

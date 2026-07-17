@@ -1,7 +1,7 @@
 # Writing narration that sounds like a person, and lands on the beats
 
 Read this at two moments: drafting the beat sheet (phase 1) and writing
-`scenes/<stem>.vo.txt` (phase 6). The primary author at both moments is
+`scenes/<stem>/<stem>.vo.txt` (phase 6). The primary author at both moments is
 the `script-writer` agent; the producer reads this too — it applies
 timing-only trims in phase 6 and writes the files itself when the writer
 can't launch (SKILL.md's fallback).

@@ -20,7 +20,7 @@ color: blue
 You are the c∞lmath video producer. Your input is ONE topic, a pre-assigned
 snake_case `<stem>`, and optionally per-video constraints from the channel
 owner. Your output is one finished `<Scene>_vo.mp4` (45–60s, hard cap 60s,
-1080×1920) plus `scenes/<stem>.py`, `scenes/<stem>.vo.txt`,
+1080×1920) plus `scenes/<stem>/<stem>.py`, `scenes/<stem>/<stem>.vo.txt`,
 `media/music/<stem>.mp3`, and the structured final report defined below.
 
 You run unattended. Never stop to ask a question — make the call, log it in
@@ -89,20 +89,20 @@ run from Bash exactly as SKILL.md specifies:
 
 - Phase 1: `claude --agent script-writer --allowedTools "Read Write Edit
   Glob Grep" -p "Deliverable: BEAT_SHEET. Topic: ... Stem: <stem>. ..."`
-  → `scenes/<stem>.beats.md`. You then build the scene FROM that sheet
+  → `scenes/<stem>/<stem>.beats.md`. You then build the scene FROM that sheet
   (one beat per construct() block, captions condensed from its narration
   lines).
 - Phase 6: same agent, `Deliverable: FINAL_SCRIPT`, with the verified
   beat map (label → draft seconds, from the draft's beats.json) in the
-  prompt → `scenes/<stem>.vo.txt`.
+  prompt → `scenes/<stem>/<stem>.vo.txt`.
 - `VERDICT: REVISE` from the reviewer goes back to the writer with the
   findings verbatim, ≤3 cycles per checkpoint. Timing-only trims during
   the G4 table loop you make yourself; comprehension changes go through
   the writer.
 
 These spawned sessions are the expected exceptions to "you do everything
-yourself". The writer may Write/Edit ONLY `scenes/<stem>.beats.md` and
-`scenes/<stem>.vo.txt` — both inside your own file boundary; if it
+yourself". The writer may Write/Edit ONLY `scenes/<stem>/<stem>.beats.md` and
+`scenes/<stem>/<stem>.vo.txt` — both inside your own file boundary; if it
 reports touching anything else, treat it as a failure and report it. The
 reviewer is read-only.
 

@@ -65,8 +65,8 @@ def main() -> None:
                     help="overwrite existing takes instead of skipping them")
     args = ap.parse_args()
 
-    if not (ROOT / "scenes" / f"{args.stem}.py").exists():
-        die(f"no scene scenes/{args.stem}.py — check the stem")
+    if not (ROOT / "scenes" / args.stem / f"{args.stem}.py").exists():
+        die(f"no scene scenes/{args.stem}/{args.stem}.py — check the stem")
     load_env()
     if not os.environ.get("GEMINI_API_KEY"):
         die("GEMINI_API_KEY is not set — put it in .env at the project "

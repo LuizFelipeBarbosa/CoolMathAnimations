@@ -31,7 +31,7 @@ CHALK_LINE = "#2B3040"
 FONT_HEADLINE = "Archivo Black"
 FONT_MONO = "Space Mono"
 
-_FONT_DIR = Path(__file__).resolve().parent.parent / "fonts"
+_FONT_DIR = Path(__file__).resolve().parent.parent / "assets" / "fonts"
 for _ttf in sorted(_FONT_DIR.glob("*.ttf")):
     manimpango.register_font(str(_ttf))
 

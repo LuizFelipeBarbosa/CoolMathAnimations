@@ -27,8 +27,8 @@ CLAUDE.md and this file seem to disagree on craft, CLAUDE.md wins.
 ## Contract
 
 - Input: ONE concept. Output: one finished `<Scene>_vo.mp4` (**target
-  45–60s**, hard cap 60s — the platform limit), plus `scenes/<stem>.py`,
-  `scenes/<stem>.beats.md`, `scenes/<stem>.vo.txt`, `media/music/<stem>.mp3`,
+  45–60s**, hard cap 60s — the platform limit), plus `scenes/<stem>/<stem>.py`,
+  `scenes/<stem>/<stem>.beats.md`, `scenes/<stem>/<stem>.vo.txt`, `media/music/<stem>.mp3`,
   a README row, and a final report.
 - One idea per video — but explained STEP BY STEP, anchored in one
   concrete instance with real numbers. Don't compress the explanation to
@@ -46,7 +46,7 @@ CLAUDE.md and this file seem to disagree on craft, CLAUDE.md wins.
    Collision-check it: `tools/register.py <stem> --precheck` (exit 0 = free).
 2. Check paid-step feasibility now (informational — missing keys select
    fallbacks later, they don't stop the run): `GEMINI_API_KEY` in `.env`
-   for music; `voice/elevenlabs.json` or `.env` ElevenLabs keys for VO.
+   for music; `assets/voice/elevenlabs.json` or `.env` ElevenLabs keys for VO.
 
 ## Fleet mode (running as the `video-producer` subagent)
 
@@ -66,9 +66,9 @@ When a `<stem>` is pre-assigned by the orchestrator, three overrides apply
 
 | # | Phase | Command | Gate |
 |---|---|---|---|
-| 1 | Concept → beat sheet | `script-writer` agent writes `scenes/<stem>.beats.md`; script review | G0 |
+| 1 | Concept → beat sheet | `script-writer` agent writes `scenes/<stem>/<stem>.beats.md`; script review | G0 |
 | 2 | Verify the math | `uv run python -` snippet | G1 hard |
-| 3 | Write the scene FROM the beat sheet | `cp scenes/_template.py scenes/<stem>.py` | — |
+| 3 | Write the scene FROM the beat sheet | `mkdir scenes/<stem> && cp scenes/_template/_template.py scenes/<stem>/<stem>.py` | — |
 | 4 | Draft render | `tools/render.sh <stem>` | G2 hard |
 | 5 | Frame QA loop | `uv run python tools/frames.py <stem> --beats --guides` + Read PNGs | G3 hard |
 | 6 | Narration + timing pass | `script-writer` agent writes `.vo.txt`; script review; `tools/voiceover.py <stem> --no-mux --strict` | G4 |
@@ -101,7 +101,7 @@ claude --agent script-writer --allowedTools "Read Write Edit Glob Grep" -p \
   "Deliverable: BEAT_SHEET. Topic: <topic>. Stem: <stem>.
    Constraints: <per-video constraints, or 'none'>."
 ```
-It writes `scenes/<stem>.beats.md` — a file, so the script reviewer can
+It writes `scenes/<stem>/<stem>.beats.md` — a file, so the script reviewer can
 cold-read it. The structure is **hook / setup / steps ×2–4 / payoff /
 recap** — per beat: what's on screen, the one narration line, estimated
 seconds. Narration and captions are the same skeleton (see
@@ -126,7 +126,7 @@ Then the **script review** — fresh eyes on the explanation chain, from a
 reviewer that has never seen the writer's reasoning or your visuals:
 ```sh
 claude --agent script-reviewer --allowedTools "Read Glob Grep" -p \
-  "Checkpoint: BEAT_SHEET. Topic: <topic>. Review scenes/<stem>.beats.md."
+  "Checkpoint: BEAT_SHEET. Topic: <topic>. Review scenes/<stem>/<stem>.beats.md."
 ```
 `VERDICT: REVISE` → re-invoke the `script-writer` with the reviewer's
 findings verbatim ("Deliverable: BEAT_SHEET revision. ... Reviewer
@@ -151,7 +151,7 @@ until green. Reusable math goes in `lib/` (pattern: `lib/pmf.py`), not
 inline in the scene.
 
 ### 3. Write the scene FROM the beat sheet
-`cp scenes/_template.py scenes/<stem>.py`. **The reviewed beat sheet is
+`mkdir scenes/<stem> && cp scenes/_template/_template.py scenes/<stem>/<stem>.py`. **The reviewed beat sheet is
 the scene's specification** — translate it, don't reinvent it:
 - one beat = one block of `construct()`, in beat-sheet order;
 - every caption is that beat's narration line condensed to caption length
@@ -163,7 +163,7 @@ the scene's specification** — translate it, don't reinvent it:
 If a beat proves undrawable or layout-infeasible, change the SCENE'S
 implementation freely — but if that forces a change to the explanation
 chain (a step added/removed/reordered, a different mechanism shown),
-update `scenes/<stem>.beats.md` to match, re-run the G0 script review on
+update `scenes/<stem>/<stem>.beats.md` to match, re-run the G0 script review on
 the updated sheet, and record the deviation in the final report. Script
 and visuals must never drift apart silently.
 
@@ -226,7 +226,7 @@ claude --agent script-writer --allowedTools "Read Write Edit Glob Grep" -p \
    Beat map (label → draft seconds): <from the draft's beats.json>.
    Constraints: <per-video constraints, or 'none'>."
 ```
-It writes `scenes/<stem>.vo.txt` per [narration.md](narration.md): one
+It writes `scenes/<stem>/<stem>.vo.txt` per [narration.md](narration.md): one
 `@<label>+<offset>` cue per beat (e.g. `@payoff+0.4` — symbolic labels,
 NEVER raw seconds; voiceover.py resolves them against the beats.json of
 whichever render it muxes, so cues survive the draft→final timing drift),
@@ -239,7 +239,7 @@ Then the **script review**, BEFORE the first synthesis — rewording is free
 until ElevenLabs has billed a line:
 ```sh
 claude --agent script-reviewer --allowedTools "Read Glob Grep" -p \
-  "Checkpoint: FINAL_SCRIPT. Topic: <topic>. Review scenes/<stem>.vo.txt.
+  "Checkpoint: FINAL_SCRIPT. Topic: <topic>. Review scenes/<stem>/<stem>.vo.txt.
    The scene is already rendered: prefer wording-only rewrites that keep
    each line's spoken length similar; anything marked [needs scene change]
    costs a draft re-render, take it only for a real comprehension gap."

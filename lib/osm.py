@@ -2,7 +2,7 @@
 
 `load_graph()` returns a lower-NYC drive network as a projected NetworkX
 MultiDiGraph (edge lengths in meters), downloading once and caching the
-graphml under media/osm/. `scene_positions()` scales the node coordinates
+graphml under cache/osm/. `scene_positions()` scales the node coordinates
 into a portrait-frame art box, and `network_lines()` packs thousands of
 street segments into a single VMobject so Manim can draw a whole city
 without one mobject per street.
@@ -17,7 +17,7 @@ takes the Manhattan Bridge). That mid-route water trap is also what
 keeps bidirectional A* ahead of plain A* — with an East Village start
 the beeline points straight at the Williamsburg Bridge, A* barely
 suffers, and the combined algorithm loses its crown. Meeting point
-lands at 0.51 of the path. See tools/verify_pathfind.py.
+lands at 0.51 of the path. See tests/verify_pathfind.py.
 """
 
 from pathlib import Path
@@ -28,13 +28,13 @@ from manim import VMobject
 # Lower New York: Manhattan below ~96th St equivalent, western Brooklyn,
 # the East River and the harbor as negative space.
 BBOX = (-74.030, 40.660, -73.920, 40.780)   # W, S, E, N
-GRAPHML = Path(__file__).resolve().parent.parent / "media" / "osm" / \
+GRAPHML = Path(__file__).resolve().parent.parent / "cache" / "osm" / \
     "nyc_drive.graphml"
 
 START_LATLON = (40.7335, -74.0030)   # West Village, Manhattan
 GOAL_LATLON = (40.6770, -73.9440)    # Crown Heights, Brooklyn — down-right
 
-# Series stats (from tools/verify_pathfind.py) — quoted across the videos:
+# Series stats (from tests/verify_pathfind.py) — quoted across the videos:
 # dijkstra 6829, a* 1471, bidi-dijkstra 4189, bidi-a* 1332 nodes explored.
 
 
