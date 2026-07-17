@@ -1,0 +1,21 @@
+# Narration for birthday_paradox (47.6s portrait draft render).
+# Beats: title 0-4.9, setup 4.9-9.1, step1(2ppl) 9.1-13.2,
+# step2(10ppl) 13.2-16.7, mechanism(6ppl/15pairs) 16.7-26.2,
+# step3(20ppl) 26.2-29.9, step4(22ppl) 29.9-32.9,
+# payoff(23ppl, crosses 50%) 32.9-38.0, recap 38.0-41.1, end card 41.1-47.6.
+# @<seconds> cues a line; un-cued lines follow on (+0.4s gap). Reworked
+# short after v3 paced the first draft's lines much slower than expected
+# (~0.45-0.5s/word with pauses) -- lines kept lean to avoid overlap.
+# Spell words the way they should SOUND. [tags] color a v3 take.
+@1.0 [curious] How many people, before two of them share a birthday?
+Most people guess something like one eighty three.
+Let's add people, one at a time.
+Two people? Basically no chance.
+Ten people... still under a coin flip.
+It's not about your birthday. It's about how many pairs exist.
+Six people isn't six chances. It's fifteen pairs.
+@28.0 Twenty people: forty one percent.
+@31.5 Twenty two: forty eight. So close.
+@35.3 [excited] Person twenty three tips it past fifty percent.
+Two fifty three pairs. More than half the year.
+[whispers] It was never about you.

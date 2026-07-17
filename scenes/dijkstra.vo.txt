@@ -1,0 +1,19 @@
+# Narration for dijkstra (50.6s portrait draft, rework).
+# Verified beats: title 0-4.6, city 4.6-7.5, endpoints 7.5-10.1,
+# zoom-in 10.1-12.9, measure streets 12.9-16.4, visit nearest 16.4-19.0,
+# note neighbors 19.0-22.4, fast repeats 22.4-24.6, zoom-out 24.6-27.1,
+# wave 27.1-34.2, flash+provably 34.2-37.9, route 37.9-43.5,
+# end card 43.5-50.6.
+# @<seconds> cues a line. Spell numbers as words. 2-3 [tags] max.
+@0.8 [curious] What's the fastest way to drive across New York?
+@5.1 And this? Every line is a real street.
+@8.8 West Village, down to Crown Heights.
+@11.9 Step one: measure every street leaving this corner.
+@16.7 Visit the nearest corner first: thirty two meters.
+@20.7 Then note how far its neighbors are from the start.
+@25.4 And that's the whole algorithm.
+@27.9 Now it floods outward, by travel time.
+@31.4 Totally blind. No idea where the goal is.
+@35.2 [excited] So the first touch of the goal is provably the fastest route.
+@40.7 There it is. Almost seven thousand corners checked.
+@44.6 Perfect route... eyes shut the whole time.

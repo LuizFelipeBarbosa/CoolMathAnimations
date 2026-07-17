@@ -1,0 +1,27 @@
+# Narration for eulers_number (EulersNumberScene, ~49.0s portrait draft).
+# Beats (draft-verified via tools/frames.py):
+#   0.0  title card
+#   4.6  setup: $1 at 100%, compounded once -> $2.00 (bar lands ~7.1, tag ~7.7)
+#  10.3  step 1 (slow): n=2, twice a year -> $2.25; "already beats $2"
+#  16.0  ceiling reveal: red target line + label, e ≈ 2.71828
+#  20.2  step 2: n=4, quarterly -> $2.4414
+#  23.1  step 3: n=12, monthly -> $2.6130
+#  25.6  mechanism step: n=365, daily -> $2.7146; gains visibly shrinking
+#  30.9  payoff: n -> infinity, bar meets the red line, yellow flash = e
+#  36.6  recap: (1+1/n)^n -> e as n -> infinity
+#  41.3  end card; ends ~49.0
+#
+# @<seconds> cues a line; un-cued lines follow the previous line + gap.
+# Spell words the way they should SOUND (e -> "ee", 2.71828 -> "two point
+# seven one eight two eight"). [tags] color a v3 take — 2-3 per video.
+@1.0 [curious] Put a dollar in the bank at a hundred percent interest for a year.
+What do you get back?
+@5.4 Once a year? Simple — your dollar turns into two.
+@10.6 Split that rate in half, compound twice, and you're already past two dollars.
+@16.6 So — how high can this go? There's a wall up here. It's called e.
+@21.9 Quarterly, monthly... it keeps climbing, every time you compound more.
+@26.3 Daily gets you to two seventy one — but each new gain is smaller than the last.
+@33.0 [whispers] Let that run forever, and it walls off, right there. That's e.
+@37.2 One plus one over n, to the n... always lands on the same number.
+Two point seven one eight two eight.
+That's e — a constant nature keeps hitting.

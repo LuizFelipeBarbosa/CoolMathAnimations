@@ -1,0 +1,20 @@
+# Narration for clt_convolution (53.7s portrait render).
+# Beats (frame-verified): title 0-5.4, spinner setup 6.3 (%s 10.5,
+# lumps 12.3), spin-twice 14.0 (convolve 15.0-17.0), mechanism 18.5
+# (routes 18.7-20.5, one-way 23.0, smooths 25.8), standardize 29.4
+# (morph 29.7-31.5), bell 33.2 (gap 34.0), m=4/8/16 land 37.4/39.6/41.7,
+# payoff indicate 42.2-43.6 + note 44.3, end card 46.9-53.7.
+# @<seconds> cues a line to a moment in the video; un-cued lines follow on.
+# Spell words the way they should SOUND — this text is heard, never seen.
+@1.0 [curious] Why does everything end up bell shaped? Watch this.
+@6.6 So here's a loaded spinner. It lands on zero, one, or two.
+@12.4 Lumpy chances — nothing like a bell.
+@15.0 Now spin it twice, and add the two spins.
+@18.9 A total of two? Three different ways.
+@23.4 But the ends? Just one way.
+@26.2 More ways in the middle, so adding smooths it out.
+@29.8 So we recenter it, and squeeze it to one spread.
+@33.6 That red curve is the target.
+@37.0 Four spins... eight... sixteen. Watch the gap shrink.
+@43.0 [excited] The lumps are gone. The bell always wins.
+@47.3 And that's the central limit theorem.

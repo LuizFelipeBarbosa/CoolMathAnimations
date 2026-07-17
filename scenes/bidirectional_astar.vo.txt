@@ -1,0 +1,23 @@
+# Narration for bidirectional_astar (54.05s final render) — pathfinding 4/4.
+# Verified beats: title 0-4.5, setup 4.5-8.6, recap p1 8.6-11.3,
+# recap p2 11.3-14.0, recap p3 14.0-16.7, plan 16.7-18.5, arrows
+# 18.5-21.2, run A 21.2-24.9, river 24.9-27.3, hunt ghost 27.3-30.1,
+# split 30.1-32.3, run B 32.3-34.9, meet 34.9-37.5, route 37.5-40.9,
+# scoreboard 40.9-47.1 (circumscribe 44.0-45.0), end card 47.1-54.5.
+# @<seconds> cues a line. Spell words the way they should SOUND.
+# [tags] color a v3 take — 2 used (hook + payoff).
+@1.0 [curious] The series finale... what if we run both tricks at once?
+@6.6 Same city, same trip, one last time.
+@9.9 Part one flooded the whole city.
+@12.8 Part two's compass fought the river.
+@15.5 Part three searched from both ends.
+@18.4 Now: two darts, each aimed at the other side.
+@22.4 Watch them race at each other.
+@26.2 There's the river trap again.
+@28.6 Alone, one dart would've hunted all this.
+@31.7 Now it's split. Each dart takes half.
+@35.9 They meet at the Manhattan Bridge.
+@38.9 Same fastest route... again.
+@41.9 So here's the whole series.
+@44.2 [excited] And the winner — both tricks: thirteen hundred corners.
+@49.3 A fifth of the search. That's how maps think.

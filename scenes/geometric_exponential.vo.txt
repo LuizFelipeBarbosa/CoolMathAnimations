@@ -1,0 +1,20 @@
+# Narration for geometric_exponential (57.5s portrait render, eleven_v3).
+# Beats (draft-verified): title 0-5.3, setup axis 5.3-11.4 (marker ~9.0),
+# slices 11.4-16.2, step1 16.2-20.0, bars 2-3 20.0-24.6, rule+fill
+# 24.6-29.3, mechanism 29.3-36.4 (morph 31.1-32.9, note ~34.3),
+# accelerate 36.4-40.7, payoff 40.7-47.4 (trace 41.4-43.3, flash ~44.5),
+# recap 47.4-50.9, end card 50.9-57.5.
+# @<seconds> cues a line; un-cued lines follow on. Spell words the way
+# they should SOUND. [tags] color a v3 take — 2-3 per video.
+@0.8 [curious] Your bus comes about once an hour. So... how long will you wait?
+@7.4 Let's count the wait, in hours.
+@10.0 The yellow mark? That's the average. One hour.
+@13.8 Thirty minute slices. Each one? A coin flip.
+@17.8 So half the time, you're done in slice one.
+@22.0 Miss, then catch it? One in four. Miss twice... one in eight.
+@28.0 Each step: half the one before.
+@30.8 Now the trick. Split every slice in two.
+@34.8 Thinner slice, smaller chance. The average? Never moves.
+@41.0 [whispers] Now... trace the edge.
+@44.8 A perfect smooth curve: e to the minus t.
+@49.2 Buses, texts, goals... any rare thing you wait for waits like this.

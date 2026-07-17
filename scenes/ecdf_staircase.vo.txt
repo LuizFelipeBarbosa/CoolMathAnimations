@@ -1,0 +1,19 @@
+# Narration for ecdf_staircase (52.9s portrait render, eleven_v3).
+# Beats (frame-verified): title 0-4.7, truth curve 4.7-10.1, five draws
+# 10.2-13.2, first jump 13.3-16.4, jumps 2-5 16.4-20.8, data's guess
+# 21.3-23.3, worst miss 23.4-26.4, n=20 26.5-29.7, n=80 29.9-32.9,
+# zoom 33.1-37.3, payoff n=320 37.9-43.6 (flash 40.3), recap 43.8-46.2,
+# end card 46.6-52.9.
+# @<seconds> cues a line; un-cued lines follow on. Spell words the way
+# they should SOUND. [tags] color a v3 take — 2-3 per video.
+@0.9 [curious] Can a pile of random numbers redraw the truth?
+@5.7 This red curve is the truth we're chasing.
+@10.5 So let's grab five random draws.
+@13.6 Watch the first point: it draws one step, exactly one fifth tall.
+Same move four more times, and that staircase is the data's guess.
+@24.3 The yellow bar? That's the worst miss.
+@27.8 Twenty draws — smaller steps, smaller miss.
+@31.3 Eighty... now one point barely moves anything.
+@35.3 See how tight that hug is?
+@38.4 [excited] Three hundred and twenty draws... the staircase basically is the truth.
+@44.3 Keep going, and that worst miss melts all the way to zero.

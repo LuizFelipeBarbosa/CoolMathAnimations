@@ -1,0 +1,17 @@
+# Narration for harmonic_divergence (~51.5s portrait render, draft-verified).
+# Beats: title 0-4, setup(term1) 4-9, setup(term2) 9-13, step1 mechanism
+# 13-20 (group 1/3+1/4 -> >1/2), steps2-3 21-28 (1/5..1/8, 1/9..1/16),
+# forever ~28-31, payoff ~31-36 (no ceiling; leap crosses target), factoid
+# ~37-40 (12,367 terms to pass 10), recap ~41-45, end card ~45-51.5.
+# @<seconds> cues a line; un-cued lines follow on (+0.4s gap — guarantees
+# no overlap). Spell words the way they should SOUND. [tags] color a v3
+# take — 2-3 per video.
+@1.0 [curious] These numbers shrink to nothing... so why won't the total stop growing?
+@7.2 Here's term one. Its value is exactly one.
+Add term two, one half — now you're at one point five.
+Now group the next two terms — a third plus a quarter is already more than a half.
+Bundle the next four — still more than half. And the next eight? Same story.
+[excited] It never stops. Another half, every batch, forever.
+So the total has no ceiling. It passes any number you pick.
+Passing ten alone takes twelve thousand, three hundred sixty seven terms.
+[whispers] Shrinking terms... and still, no ceiling. This one never stops.

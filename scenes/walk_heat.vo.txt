@@ -1,0 +1,19 @@
+# Narration for walk_heat (56.2s draft-verified portrait render).
+# Beats: title 0-4.7, setup 4.7-9.0, flips 9.0-16.6, release 16.6-20.7,
+# mechanism t=1 20.7-24.6, t=2 smoothing 24.6-29.7, zoom out 29.7-33.0,
+# t=16 + red curve 33.0-38.1, t=64/256 38.1-43.7, payoff 43.7-49.3,
+# end card 49.3-56.2.
+# @<seconds> cues a line; un-cued lines follow on. Spell words the way
+# they should SOUND. [tags] color a v3 take — 2-3 per video.
+@1.0 [curious] Why does pure randomness... spread exactly like heat?
+@6.9 Meet one walker, sitting at zero.
+@9.9 Every second, it flips one coin.
+@13.2 Left... right... left. No pattern at all.
+@18.0 One walker's chaos. Now release three hundred.
+@21.8 Watch. Half go left... half go right.
+@26.4 Every pile splits, and the middle fills in.
+@30.8 That's smoothing. So zoom out, and let it run.
+@36.2 See the red curve? That's how heat spreads.
+@40.4 And the crowd just fills it in.
+@44.6 [excited] One walker? Pure chance. The whole crowd? A law.
+@50.8 Heat is just crowds of random walks.

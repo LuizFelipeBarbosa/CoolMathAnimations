@@ -1,0 +1,21 @@
+# Narration for negbinom_gamma (56.6s portrait render, reworked).
+# Beats (draft-verified): title 0-4.8, setup labels+axis 4.9-8.1,
+# demo run 8.4-13.9 (result lands ~13.0), average marker 14.2-16.2,
+# bars grow 16.3-19.0, chunky staircase 19.8-21.0,
+# mechanism: why-a-bump cap 21.6-22.5, mini slope 22.5-25.7,
+# three waits stack 25.7-29.4, all-three-short cap 30.5-31.9,
+# gamma curve 31.9-35.8, move: 1/4 slow 36.4-39.5, 1/8+1/16 40.3-44.0,
+# payoff cap 44.7 + yellow indicate 45.1-46.9, end card 49.3-56.6.
+# @<seconds> cues a line; un-cued lines follow on. Spell words the way
+# they should SOUND — this text is heard, never seen.
+@1.0 [curious] How long until your third lucky break?
+@5.6 Say luck strikes about once an hour.
+@9.2 So let's play one round — a check every half hour.
+@13.4 Third win, check six: three hours. Exactly average.
+@18.4 But that's just one run — here's every run at once.
+@22.6 So... why a bump, and not a slope?
+@27.2 One wait alone is usually short. But you're stacking three, end to end.
+@32.8 All three short at once? Almost never — so it bumps.
+@37.3 Now check twice as often.
+@40.6 Then finer, and finer — watch it melt.
+@46.2 [excited] There it is: the gamma. One wait's a slope... three waits make a bump.

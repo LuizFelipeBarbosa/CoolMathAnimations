@@ -1,0 +1,21 @@
+# Narration for bidirectional_dijkstra (57.5s portrait draft).
+# Verified beat map: title 0-4.6, setup 4.6-8.8 (caption 6.9),
+# recap flood 8.9-13.2 (cost caption 13.3), new idea 16.1 (ripple 16.4),
+# geometry glide 19.3, big circle 21.6-23.2, split 25.6-27.7,
+# note "quarter+quarter" 29.5, back to streets 32.6, run 34.2-40.3,
+# meet 40.9, route 42.4-44.2, payoff caption 45.2 + note 45.9,
+# end card 49.4 (text ~51.7), video ends 57.5.
+# @<seconds> cues a line; un-cued lines follow on. Spell words the way
+# they should SOUND. [tags] color a v3 take - 2-3 per video.
+@1.0 [curious] Last time, one wave searched the whole city. What if we ran two?
+@7.0 Same map. Same trip.
+@9.5 Quick recap: Dijkstra floods out from the start, blind.
+@14.1 Nearly seven thousand corners checked.
+@16.6 So, new idea — the goal fires a wave back.
+@21.6 A wave's cost is its area. One wave? One big disc.
+@26.6 They meet halfway, so it's half the radius — a quarter the area.
+@31.7 A quarter plus a quarter? That's half the work.
+@35.2 Now the real streets. Two waves, same speed.
+@41.4 They meet in the middle — right by the river.
+@45.8 [excited] Forty two hundred corners, not sixty eight hundred. Forty percent less.
+@51.2 Two small waves... beat one big one.

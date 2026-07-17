@@ -1,0 +1,21 @@
+# Narration for three_distributions (54.2s portrait render, reworked).
+# Beats (draft-verified): title 0-4.6, setup 4.6-9.1 (bars 7.9),
+# mechanism-1 9.1-13.4 (odds land 10.8), red target 13.4-17.6 (lands 15.4),
+# grow loop 17.6-25.45, match 25.45-28.75, act-2 reset 28.75-32.15
+# (poisson lands 31.25), average pin 32.15-34.55 (marker 32.95),
+# rare loop 34.55-41.4, match again 41.4-43.1, payoff 43.1-47.2
+# (flash 43.9-44.7), end card 47.2-54.2.
+# @<seconds> cues a line; un-cued lines follow on. Spell words the way
+# they should SOUND. [tags] color a v3 take — 2-3 per video.
+@1.0 [curious] Three laws of chance... secretly one shape?
+@5.2 Here's a raffle box. Twenty tickets, six winners, draw ten.
+@10.1 But every win makes the next draw less likely.
+@15.0 This red outline? Odds if draws never interacted.
+@19.2 So grow the box — same mix, way more tickets.
+@23.7 Soon one win barely moves the odds.
+@27.1 And look — perfect match.
+@29.9 Round two: now winners get rare.
+@33.2 More draws, rarer wins — but the average still won't budge.
+@42.2 The shapes lock in again.
+@44.2 [excited] Three names. One shape. Only the average survived.
+@49.3 That's two different paths... one story.

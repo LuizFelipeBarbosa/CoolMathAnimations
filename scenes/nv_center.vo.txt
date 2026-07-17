@@ -1,0 +1,20 @@
+# Narration for nv_center (scene extended in rev 4 to give the mechanism
+# section real breathing room -- see updated BEATS comment in nv_center.py).
+# @<seconds> cues a line; un-cued lines follow on (+0.4s gap) -- they can
+# never overlap by construction. Spell words the way they should SOUND.
+# [tags] color a v3 take -- budget 2-3 per video.
+# rev 4 (timing pass): merged the two path lines and the two magnet-beat
+# lines (13 -> 11 lines) so the mechanism section fits without the video
+# running past the 60s hard cap.
+
+@1.0 [curious] why does one scratched atom in a diamond act like a compass?
+@5.6 this is diamond -- just carbon atoms in a repeating grid.
+@9.9 swap one carbon for nitrogen -- right there.
+@13.7 next door, pull one atom out -- that gap traps an electron.
+it can point one of two ways, like a tiny compass needle. that's its spin.
+@22.9 together, that's the nitrogen, the gap, the electron -- the en-vee centre.
+@27.4 shine green light on it. it glows red on the way back down.
+one path back is quick and bright. the other detours -- dimmer.
+here's the amazing part -- a magnet can nudge that spin needle, and nudge the glow.
+[excited] so the glow's brightness alone tells you the magnetic field.
+[whispers] one swapped atom, lit by light -- sensing a field, at room temperature.

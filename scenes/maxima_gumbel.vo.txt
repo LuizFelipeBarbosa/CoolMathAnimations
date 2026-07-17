@@ -1,0 +1,21 @@
+# Narration for maxima_gumbel (53.9s portrait render, eleven_v3).
+# Beats (draft-verified): title 0-4.8, setup 4.8-9.9 (dots land 8.1),
+# record 9.9-12.4, drift 12.4-18.1 (batch 16 at 13.0, 64 at 15.8),
+# "same step" insight 18.1-21.3, slide 21.3-27.4 (motion 23.0-24.8,
+# land caption 25.4), pile 27.4-30.8 (bars 28.0-29.8), red curve 30.8-34.0
+# (drawn 31.4-32.8), convergence 34.0-42.1, payoff 42.1-46.7 (flash 43.2),
+# end card 46.7-53.9.
+# @<seconds> cues a line; un-cued lines follow on. Spell words the way they
+# should SOUND (Gumbel -> "gum-bell"). [tags] color a v3 take — 2 per video.
+@1.0 [curious] Averages get a bell curve. Do records get one too?
+@6.6 Start small: four random waits, one dot each.
+@10.2 Now keep just the biggest. That's the record.
+@13.9 Add more waits, and watch the record climb.
+@19.2 See the steps? Same size every time we quadruple.
+@23.2 So slide each record back by its climb.
+@26.0 They all land together.
+@28.4 Pile up thousands of batches like that.
+@31.8 And the pile hugs one fixed red curve.
+@35.4 Grow the batch — sixteen, sixty four, a thousand — it locks on tight.
+@43.4 [excited] Records get their own lopsided bell. The gum-bell.
+@48.0 Averages get the bell. Records get the gum-bell.

@@ -1,0 +1,21 @@
+# Narration for golden_spiral (56.7s portrait render, reworked cut).
+# Beats (draft-verified): title 0-4.5, setup 4.5-9.4, step1 9.4-17.4
+# (edge ~11.6, 1+1=2 ~13.5, square grows 14.4-15.7), step2 17.5-21.0,
+# accel 21.2-28.6, spiral 28.7-33.9, joints zoom 34.4-39.3,
+# ratios 39.5-42.9, payoff 43.1-50.1 (34x21 ~43.9, phi ~46.5,
+# yellow ~47.5), end card 50.2-56.7.
+# @<seconds> cues a line; un-cued lines follow on. Spell words the way
+# they should SOUND (phi -> "fie"). [tags] color a v3 take — 2-3 per video.
+@1.0 [curious] One, one, two, three, five... what do these numbers draw?
+@7.0 Start tiny. Two squares, each one by one.
+@10.4 Now the rule: a new square fills the top edge.
+@14.2 One plus one — so the new side is two.
+@17.8 Same move again — one plus two makes three.
+@22.0 And now it snowballs: five... eight... thirteen... twenty one.
+@29.0 Now, one quarter circle in every square.
+They chain into a single spiral.
+@35.2 Look closer — every turn starts right where the last one ends.
+@40.6 But watch this: divide each side by the last.
+@44.2 And the full rectangle? Thirty four by twenty one.
+@47.6 [excited] That ratio is fie. The golden ratio.
+@51.0 Add the last two... forever.

@@ -1,0 +1,21 @@
+# Narration for walk_brownian (55.65s portrait render, draft-verified).
+# Beats: title 0-4.6, axis+coin 4.6-8.1, flip1 8.7-10.9, flips2-3 11.4-13.3,
+# rapid 13.8-17.3, squeeze#1 17.9-19.8, continuation 20.8-23.2,
+# red band 23.8-28.4, flatten demo 29.0-32.1, restore 32.1-34.8,
+# squeeze#2 35.3-37.6, squeeze#3 38.3-40.7, zoom 42.2-44.8, flash 45.3,
+# payoff cap 46.2-48.3, end card 48.3-55.65.
+# @<seconds> cues a line; un-cued lines follow on. Spell words the way they
+# should SOUND (brownian -> "brow-nee-an"). [tags] color a v3 take.
+@1.0 [curious] What shape do a thousand coin flips draw?
+@6.5 One coin: heads up, tails down.
+@9.6 First flip's tails... so we step down.
+@14.0 Then heads, heads... and thirteen more, fast.
+@18.4 Now squeeze: time by four, height by two.
+@22.1 Same coin — it just keeps flipping.
+@24.5 That's why: the red band only grows by the square root of time.
+@29.3 Height by sixty four instead? Flat.
+@32.5 Only that square root scaling keeps the wiggle alive.
+@36.2 So squeeze again — two hundred fifty six... then a thousand twenty four.
+@42.9 Now zoom in.
+@45.3 [excited] Still jagged. It never, ever smooths out.
+@49.2 That's brow-nee-an motion — randomness, at every scale.

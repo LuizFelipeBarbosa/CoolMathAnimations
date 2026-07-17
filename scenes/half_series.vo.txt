@@ -1,0 +1,15 @@
+# Narration for half_series (45.3s portrait render, eleven_v3).
+# Beats: title 0-4.4, setup 4.4-9.6, step1 9.6-16.9, rule+fill 16.9-27.4,
+# payoff 27.4-34.4, recap 34.4-38.2, end card 38.2-45.3.
+# @<seconds> cues a line; un-cued lines follow on. Spell words the way they
+# should SOUND. [tags] color a v3 take — 2-3 per video, hook + payoff.
+@0.8 [curious] Half, plus a quarter, plus an eighth, forever. What's the total?
+@6.6 This square is everything — exactly one.
+@10.4 Step one: take half. That's the big blue piece.
+@14.6 And the other half? Still empty.
+@17.7 Now here's the rule. Every new piece grabs half of whatever's left.
+@22.8 A quarter... an eighth... and watch the empty box shrink.
+@28.2 Look at that tiny gap. It's exactly the size of the last piece you added.
+@32.8 So the leftover keeps halving — smaller than anything you could name.
+@36.6 [whispers] Which means the pieces fill the whole square.
+@40.0 Add them all, forever... exactly one.

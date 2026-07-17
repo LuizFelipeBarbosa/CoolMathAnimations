@@ -1,0 +1,18 @@
+# Narration for pi_circle (52.5s portrait render, draft-verified).
+# Beats: title 0-4.5, wheel+width 4.5-9.7, ruler+unit demo 9.7-13.9,
+# park+dot 13.9-17.0, slow quarter roll 17.0-21.4, mechanism hold 21.4-24.4,
+# finish the turn 24.4-30.7, payoff at pi 30.7-34.3, check: 3 widths 34.3-39.2,
+# little extra 39.2-42.5, recap 42.5-45.9, end card 45.9-52.5.
+# @<seconds> cues a line; un-cued lines follow on. Spell words the way they
+# should SOUND (pi -> "pie"). [tags] color a v3 take — 2 per video here.
+@0.8 [curious] How far does a circle travel in one full turn?
+@5.4 Take a circle. Any circle at all.
+@8.9 Its width, straight across, is exactly one.
+@12.4 This ruler counts in circle widths — one tick, one width.
+@17.7 Now keep your eye on the yellow dot... and roll.
+@22.4 The stretch of red rim it lays down... equals the distance it's rolled.
+@28.7 Keep going. One full turn.
+@31.5 [excited] It lands on pie. Exactly.
+@34.6 So... does the width really fit three point one four times?
+@40.8 Three full widths, plus a little extra.
+@44.2 And that's every circle — the distance around is pie times the width.

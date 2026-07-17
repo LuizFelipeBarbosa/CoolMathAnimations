@@ -1,0 +1,20 @@
+# Narration for bernoulli_poisson (58.0s portrait render, reworked).
+# Beats (draft-verified): title 0-4.7, hour line 6.2, four texts 9.4,
+# grid 14.0, chance 16.5, coin 19.3 / flip 20.5-21.5 / heads 23.3,
+# flip-rest 25.7, merge 28.7, mechanism n=24 31.6 (note 32.3),
+# zoom 36.7, split 39.1, n=240 43.6, dissolve 46.3,
+# payoff Indicate 47.3-48.5 (note 49.0), end card 50.8-58.0.
+# @<seconds> cues a line; un-cued lines follow on. Spell words the way
+# they should SOUND. [tags] color a v3 take — 2-3 per video.
+@1.0 [curious] Three texts an hour, on average. But when do they actually land?
+@6.8 Here's one hour of your life.
+@9.9 Four texts landed — totally random, no schedule.
+@14.4 So let's chop it into twelve slots.
+@16.9 Three, on average — twelve slots, one in four odds each.
+@23.6 Heads! A text lands in that slot.
+@26.6 Flip the rest... but two land in one slot — four texts, three hits.
+@32.2 Double the slots, halve the chance — the average stays three.
+@37.3 Now zoom in... finer slots pull the pair apart.
+@44.0 Slots without end, chance near zero — still three an hour.
+@49.3 [excited] Burr-noo-lee... becomes pwah-sohn.
+@53.6 Pure randomness, in pure time.

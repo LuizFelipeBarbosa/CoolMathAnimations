@@ -1,0 +1,17 @@
+# Narration for monty_hall (draft ~50.8s portrait render).
+# Beats: title 0-4.7, setup 4.7-17.5 (doors, pick, host forced open door 2),
+# offer 17.5-20.7, mechanism 20.7-28.8 (3 worlds), mechanism recap 28.8-35.1,
+# payoff 35.1-40.6 (bars + yellow flash), recap 40.6-43.4, end card 43.4-50.8.
+# @<seconds> cues a line; un-cued lines follow on. Spell words the way they
+# should SOUND. [tags] color a v3 take -- 2-3 per video.
+@1.0 [curious] Three doors. One car, two goats. Should you switch?
+@6.6 You pick door one -- and the host already knows where the car is.
+@11.5 He can't open your door, or the car's. So he's forced to open door two.
+@18.2 Stick with door one... or switch to door three?
+@21.8 Picture all three places the car could be.
+@25.0 Door one, and switching just trades one goat for another.
+Door two or three, and the host's forced reveal hands you the car.
+@33.0 Two of three worlds -- switching wins.
+So switch wins two thirds of the time. Stay wins just one third.
+@40.7 [whispers] Which means switching literally doubles your odds.
+Same three doors, same one guess -- just switch, and win twice as often.

@@ -1,0 +1,20 @@
+# Narration for binomial_normal (51.6s portrait render, reworked).
+# Beats (draft-verified): title 0-4.8, flips demo 6.0-9.3, bar pile
+# 10.2-12.6, average marker 12.6-14.9, number line 14.9-17.0,
+# STEP 1 recenter (drop 17.9-19.8) 17.0-21.4, double to 8 (spread)
+# 21.4-25.0, STEP 2 squeeze (25.9-27.7) 25.0-29.1, target bell
+# 29.1-32.7, doubling loop n16 @33.5 n32 @35.6 n64 @37.3, payoff
+# 39.1-44.2 (Indicate 40.1-41.5), end card 44.2-51.6.
+# @<seconds> cues a line; un-cued lines follow on. Spell words the way
+# they should SOUND. [tags] color a v3 take — 2 per video here.
+@1.0 [curious] Flip four coins... how many heads will you get?
+@6.4 Here's one run: heads, tails, tails, heads. Two.
+@10.8 Here's how likely each count is.
+@13.7 The most likely: two heads. The average.
+@18.0 Step one: slide it, till the average hits zero.
+@22.3 Now double it: eight coins. The pile spreads.
+@26.2 Step two: squeeze it down by that spread.
+@30.2 And this red curve? That's the target.
+@33.9 Same two moves, more and more coins... watch it melt in.
+@40.2 [excited] Sixty four coins... it IS the bell.
+@45.4 Center it. Squeeze it. Always the bell.

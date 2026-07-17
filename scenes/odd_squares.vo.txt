@@ -1,0 +1,20 @@
+# Narration for odd_squares (47.9s portrait render, eleven_v3).
+# Beats (from render's beats.json): hook 0.0-4.4, setup 4.4-11.0,
+# step1 11.0-21.2 (full mechanism, both L sub-moves), step2 21.2-25.3,
+# step3 25.3-28.7, payoff 28.7-37.1, recap 37.1-40.7, end 40.7-47.9
+# (end card hold -- silence, no cued line).
+# @<label>+<offset> cues a line to a beat the scene recorded; un-cued
+# lines follow the previous line +0.4s. Spell words the way they should
+# SOUND. [tags] color a v3 take -- budget 2-3 per video (hook + payoff).
+
+@hook+0.5 [curious] Add up odd numbers... why's it always a square?
+@setup+0.5 Start small — just one tile. That's a square.
+That's a square number: the tile count of any square.
+@step1+0.4 Now wrap an L-shaped layer — two tiles on top.
+One more down the side closes the corner.
+Three tiles: your next odd number. Two-by-two, four total.
+@step2+0.4 Same move again: five tiles — three-by-three, nine total.
+@step3+0.4 Keep going: seven tiles, sixteen total.
+@payoff+0.4 Same trick each time: tiles on top, one more down the side — always odd.
+[whispers] And that's why it's a square.
+@recap+0.4 One, four, nine, sixteen — just odd numbers, wrapped.

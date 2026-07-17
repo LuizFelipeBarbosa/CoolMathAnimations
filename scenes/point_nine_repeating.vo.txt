@@ -1,0 +1,20 @@
+# Narration for point_nine_repeating (55.1s portrait draft render, after
+# widening the payoff hold by 3.0s to let recap narration land in sync).
+# Beats: hook 0-5.0, setup 5.0-8.9, step1 8.9-16.5, step2 16.5-19.0,
+# step3 (mechanism + zoom) 19.0-25.5, step4 (algebra) 25.5-35.8,
+# payoff 35.8-44.5, recap ~44.5-48.7, end card ~48.7-54.9.
+# @<seconds> cues a line to a video timestamp -- these were re-derived
+# from the FIRST synthesis's printed timing table (real v3 pacing is
+# ~2.0-3.0 words/sec, slower than the ~2.5-2.8 estimate), not just the
+# scene's visual ledger; un-cued lines follow the previous line +0.4s.
+# Spell words the way they should SOUND (0.999... -> "zero point nine
+# repeating" / "point nine"). [tags] color a v3 take -- 2 used here.
+@0.4 [curious] zero point nine, nines that never stop... does that equal one?
+@6.6 this bar is the number one. the nines never stop — there's always one more.
+@13.1 point nine fills nine of ten slices — one tenth stays empty.
+@18.5 add one more nine — the gap shrinks again, ten times smaller.
+@22.8 here's why. each new nine eats nine tenths of what's left.
+@28.1 second check: times ten, subtract the original — the nines cancel, leaving nine x equals nine. so x is one.
+@37.5 the gap can't go negative — it only shrinks below every positive number.
+[whispers] the only number that small? zero.
+@46.1 so zero point nine repeating, and one, are the same number.

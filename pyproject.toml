@@ -1,0 +1,9 @@
+[project]
+name = "cool-algorithm-visuals"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "google-genai>=2.11.0",
+    "manim>=0.20.1",
+    "osmnx>=2.1.0",
+]

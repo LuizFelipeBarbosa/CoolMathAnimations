@@ -1,0 +1,19 @@
+# Narration for astar (51.5s portrait render) — pathfinding 2/4.
+# Verified beats: title 0-4.4, setup 4.4-9.3, flood recap 9.3-11.9,
+# mechanism a (driven) 13.0-16.7, b (beeline) 16.7-21.7, c (lowest
+# total) 21.7-24.4, dart 25.0-27.0, river trap 28.6-31.1, shore hunt
+# 31.7-34.4, bridge+sprint 35.0-36.1, route 36.5-38.3, counts 40.0,
+# circumscribe 41.6-42.6, end card 44.4-51.5.
+# @<seconds> cues a line. Spell words the way they should SOUND.
+# [tags] color a v3 take — 2 used (hook + payoff).
+@1.0 [curious] Same city, same trip as part one... but this time, our search gets a compass.
+@9.7 First — what did searching blind cost?
+@13.4 A star's first number: how far you've driven.
+@17.2 Second number: the beeline still left to the goal.
+@22.0 Add them. Lowest total goes first.
+@25.0 So it stops flooding, and darts at Brooklyn.
+@29.2 And then... the river.
+@32.0 Corners that cost more lose — it slides down the shore.
+@35.8 The Manhattan Bridge! Across — same fastest route.
+@40.6 [excited] Fourteen hundred corners, instead of nearly seven thousand.
+@45.4 Even against a river, the compass wins.
